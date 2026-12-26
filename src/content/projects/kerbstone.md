@@ -4,8 +4,8 @@ category: Games
 owner: ["John Henry Donovan"]
 description: Daily puzzle built around the solar alignments of Irish monuments.
 status: true
-link: https://radioireland.org/
+link: https://kerbstone.ie/
 foundingYear: 2026
 ---
 
-I got fed up with trying to listen to Irish radio through cluttered websites and apps, so I built a really simple radio player. No ads, no account, just pick a station and it plays. It also installs as an app on your phone/desktop.
+Kerbstone is a daily puzzle about light at Ireland’s ancient sites. The short facts about each site are there to spark interest, not to serve as a guide. If you plan to visit, check access and opening times with the people who look after the site, such as Heritage Ireland.
