@@ -5,6 +5,7 @@ owner: ["IrishData"]
 description: Hundreds of reports turning Irish public datasets into maps and charts, nationally and by county.
 status: true
 link: https://www.irishdata.ie/
+foundingYear: 2026
 ---
 
 Public information about Ireland is often buried in spreadsheets. Irish Data turns it into more than 750 reports with maps and charts on homes, health, transport, nature, money and more, which you can explore for the whole country or down to your own county.

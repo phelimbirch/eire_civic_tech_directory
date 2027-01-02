@@ -2,7 +2,7 @@
 ---
 title: Vetted.ie
 category: Housing
-owner: ["Unknown"]
+owner: ["Jamie Farrelly"]
 description: Check an Irish home before you bid.
 status: true
 link: https://vetted.ie/
